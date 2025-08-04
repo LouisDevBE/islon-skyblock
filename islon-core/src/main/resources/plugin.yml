@@ -1,0 +1,7 @@
+name: islon-skyblock
+version: '1.0'
+main: dev.ldhdev.islonCore.IslonCore
+api-version: '1.20'
+author: DhaenDevelopments
+softdepend:
+  - Vault
